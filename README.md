@@ -1,4 +1,4 @@
-# esp32-modbus-rtu-scanner
+
 # ESP32 Modbus RTU Bus Scanner
 
 A lightweight, zero-dependency **ESP32 / ESP32-S3** firmware utility for discovering active **Modbus RTU** slave nodes across industrial **RS485** buses—built for real-world HVAC plant rooms, chillers, VFDs, energy meters, boilers, and PLC panels.
